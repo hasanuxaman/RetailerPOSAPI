@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>RetailerPOS.Procurement</RootNamespace>
+    <AssemblyName>RetailerPOS.Procurement</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Service\Services\Services.cs" />
+    <Compile Remove="UnitOfWorks\Interface\IContactParsonUnitOfWork.cs" />
+    <Compile Remove="UnitOfWorks\Interface\IVendorSupplierUnitOfWork.cs" />
+    <Compile Remove="UnitOfWorks\UnitOfWorks\ContactPersonUnitOfWork.cs" />
+    <Compile Remove="UnitOfWorks\UnitOfWorks\VendorSupplierUnitOfWork.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="12.0.1" />
+    <PackageReference Include="AutoMapper.Extensions.Microsoft.DependencyInjection" Version="12.0.1" />
+    <PackageReference Include="Microsoft.AspNetCore.Hosting" Version="2.1.0" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="8.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AFP.DATA\AFP.DATA.csproj" />
+    <ProjectReference Include="..\AFP.DTOS\AFP.DTOS.csproj" />
+    <ProjectReference Include="..\AFP.Repository\AFP.Repository.csproj" />
+  </ItemGroup>
+
+</Project>

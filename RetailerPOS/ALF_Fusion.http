@@ -1,0 +1,6 @@
+@ALF_Fusion.Net_8_HostAddress = http://localhost:5167
+
+GET {{ALF_Fusion.Net_8_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

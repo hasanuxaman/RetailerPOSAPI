@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AFP.DATA\AFP.DATA.csproj" />
+    <ProjectReference Include="..\AFP.DTOS\AFP.DTOS.csproj" />
+    <ProjectReference Include="..\AFP.Fusion.RnD\AFP.Fusion.RnD.csproj" />
+    <ProjectReference Include="..\AFP.Repository\AFP.Repository.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,75 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <InvariantGlobalization>false</InvariantGlobalization>
+    <RootNamespace>RetailerPOS</RootNamespace>
+<AssemblyName>RetailerPOS</AssemblyName>
+    <UserSecretsId>b143c1ad-5e78-43c3-89bf-25097d09af64</UserSecretsId>
+    <DockerDefaultTargetOS>Linux</DockerDefaultTargetOS>
+    <DockerComposeProjectPath>..\docker-compose.dcproj</DockerComposeProjectPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="DbContexts\**" />
+    <Compile Remove="DB_Script\**" />
+    <Compile Remove="DTOs\**" />
+    <Compile Remove="IRepository\**" />
+    <Compile Remove="Models\**" />
+    <Compile Remove="Repository\**" />
+    <Content Remove="DbContexts\**" />
+    <Content Remove="DB_Script\**" />
+    <Content Remove="DTOs\**" />
+    <Content Remove="IRepository\**" />
+    <Content Remove="Models\**" />
+    <Content Remove="Repository\**" />
+    <EmbeddedResource Remove="DbContexts\**" />
+    <EmbeddedResource Remove="DB_Script\**" />
+    <EmbeddedResource Remove="DTOs\**" />
+    <EmbeddedResource Remove="IRepository\**" />
+    <EmbeddedResource Remove="Models\**" />
+    <EmbeddedResource Remove="Repository\**" />
+    <None Remove="DbContexts\**" />
+    <None Remove="DB_Script\**" />
+    <None Remove="DTOs\**" />
+    <None Remove="IRepository\**" />
+    <None Remove="Models\**" />
+    <None Remove="Repository\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="ConnectionFectory.cs" />
+    <Compile Remove="Controllers\Procurment\SupplierVendorController.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MailKit" Version="4.7.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.5" />
+    <PackageReference Include="Microsoft.AspNetCore.SignalR" Version="1.1.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.1" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.1" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="8.0.1">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.0" />
+    <PackageReference Include="Microsoft.VisualStudio.Azure.Containers.Tools.Targets" Version="1.19.5" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.4.0" />
+    <PackageReference Include="System.Management" Version="8.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AFP.DATA\AFP.DATA.csproj" />
+    <ProjectReference Include="..\AFP.DTOS\AFP.DTOS.csproj" />
+    <ProjectReference Include="..\AFP.Fusion.Costing\AFP.Fusion.Costing.csproj" />
+    <ProjectReference Include="..\AFP.Fusion.Procurment\AFP.Fusion.Procurment.csproj" />
+    <ProjectReference Include="..\AFP.Fusion.RnD\AFP.Fusion.RnD.csproj" />
+    <ProjectReference Include="..\AFP.Fusion.Users\AFP.Fusion.Users.csproj" />
+    <ProjectReference Include="..\AFP.Reports\AFP.Reports.csproj" />
+    <ProjectReference Include="..\AFP.Repository\AFP.Repository.csproj" />
+  </ItemGroup>
+
+</Project>
